@@ -6,7 +6,7 @@ export default function AuthLayout({ title, subtitle, footer, children }) {
       <div className="w-full max-w-[380px]">
         <div className="mb-8 flex items-center justify-center gap-2.5">
           <Logo />
-          <span className="text-[15px] font-semibold">Tarefas</span>
+          <span className="text-[15px] font-semibold">Vortex</span>
         </div>
 
         <div className="rounded-2xl border border-line bg-surface p-7">
